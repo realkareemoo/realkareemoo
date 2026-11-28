@@ -1,7 +1,9 @@
 <h1 align="left">Hey, welcome to my GitHub!</h1><p>
   I'm a software engineer passionate about building useful software.<br />
   I solve problems through thoughtful engineering.
+</p><p>
   Here, you'll find my projects and the technologies behind them.
+</p><p>
   I hope you find something useful to explore, learn from, or build upon.
 </p>Languages
 <p>
